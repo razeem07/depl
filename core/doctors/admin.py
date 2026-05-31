@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Doctor
+from .models import Doctor,Department
 
 # Register your models here.
 
@@ -7,3 +7,4 @@ from .models import Doctor
 
 
 admin.site.register(Doctor)
+admin.site.register(Department)
