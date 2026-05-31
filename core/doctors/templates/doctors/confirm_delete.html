@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Delete Doctor</title></head>
+<body>
+
+<h1>Delete {{ doctor.name }}?</h1>
+<p>This action cannot be undone.</p>
+
+<form method="POST">
+    {% csrf_token %}
+    <button type="submit">Yes, Delete</button>
+    <a href="{% url 'doctors:list' %}">Cancel</a>
+</form>
+
+</body>
+</html>
